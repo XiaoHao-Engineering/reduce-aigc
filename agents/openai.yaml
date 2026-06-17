@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reduce Aigc"
+  short_description: "Help with Reduce Aigc tasks"
+interface:
+  display_name: "降低AIGC"
+  short_description: "降低中文论文AI检测率的润色改写，包括语序调整、句式变换、词汇替换、标点处理"
